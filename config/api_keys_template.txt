@@ -1,0 +1,3 @@
+# Template only. Do not put real credentials in this file.
+NEWS_API_KEY=replace_with_your_key_locally
+TRANSLATION_API_KEY=replace_with_your_key_locally
